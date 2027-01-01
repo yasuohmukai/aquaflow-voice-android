@@ -1,0 +1,3 @@
+-keep class com.aquaflow.voice.** { *; }
+-dontwarn okhttp3.**
+-dontwarn okio.**

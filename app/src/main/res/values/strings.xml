@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AquaFlow Voice</string>
+    <string name="accessibility_service_label">AquaFlow 高速音声入力</string>
+    <string name="accessibility_service_description">音量ダウンキーの長押し（Push-to-Talk）を検知してリアルタイム文字起こしバーを表示し、AIでフィラー除去・句読点整形したテキストを現在のカーソル位置へ即座に入力します。パスワードや通常のキー入力を外部へ送信することはありません。</string>
+</resources>
